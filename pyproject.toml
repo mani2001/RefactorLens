@@ -1,0 +1,37 @@
+[project]
+name = "refactorlens"
+version = "0.2.0"
+description = "AI agent that detects upstream library changes and suggests codebase upgrades, built on LangChain Deep Agents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # Core agent framework — LangChain Deep Agents SDK
+    # Provides create_deep_agent, subagents, virtual filesystem, write_todos, task, etc.
+    "deepagents>=0.6,<0.7",
+    # Model providers — Nebius for orchestrator, Anthropic optional for analyzer/advisor
+    "langchain-nebius>=0.2.0",
+    "langchain-anthropic>=0.3.0",
+    # Tools / IO
+    "tavily-python>=0.5",
+    "pydantic>=2.0",
+    "typer>=0.12",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.scripts]
+refactorlens = "refactorlens.main:app"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

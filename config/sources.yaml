@@ -1,0 +1,71 @@
+sources:
+  - name: OpenAI
+    official_domains:
+      - "openai.com"
+    docs_domains:
+      - "platform.openai.com"
+    changelog_domains:
+      - "platform.openai.com"
+      - "openai.com"
+    docs_index_url: null
+    keywords:
+      - "api"
+      - "model"
+      - "deprecation"
+      - "gpt"
+      - "embedding"
+      - "breaking"
+
+  - name: Anthropic
+    official_domains:
+      - "anthropic.com"
+    docs_domains:
+      - "docs.anthropic.com"
+    changelog_domains:
+      - "docs.anthropic.com"
+      - "anthropic.com"
+    docs_index_url: null
+    keywords:
+      - "claude"
+      - "api"
+      - "model"
+      - "breaking"
+      - "deprecation"
+
+  - name: LangChain
+    official_domains:
+      - "langchain.com"
+    docs_domains:
+      - "python.langchain.com"
+      - "docs.langchain.com"
+    changelog_domains:
+      - "python.langchain.com"
+      - "docs.langchain.com"
+      - "github.com"
+    docs_index_url: null
+    keywords:
+      - "breaking"
+      - "deprecation"
+      - "migration"
+      - "release"
+
+  - name: Tavily
+    official_domains:
+      - "tavily.com"
+    docs_domains:
+      - "docs.tavily.com"
+    changelog_domains:
+      - "docs.tavily.com"
+      - "tavily.com"
+      - "github.com"
+    docs_index_url: "https://docs.tavily.com/llms.txt"
+    keywords:
+      - "search"
+      - "extract"
+      - "crawl"
+      - "map"
+      - "research"
+      - "release"
+      - "changelog"
+      - "deprecation"
+      - "breaking"
